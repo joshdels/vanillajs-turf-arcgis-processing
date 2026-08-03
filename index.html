@@ -4,18 +4,48 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>ArcGIS Conversion</title>
+    <link rel="stylesheet" href="styles.css" />
     <link
       rel="stylesheet"
       href="https://unpkg.com/maplibre-gl@^6.0.0/dist/maplibre-gl.css"
     />
+    <script src="https://unpkg.com/maplibre-gl@6.0.0/dist/maplibre-gl.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/@turf/turf@7/turf.min.js"></script>
   </head>
   <body>
-    <h1>Testing</h1>
-    <div id="map" style="height: 400px"></div>
+    <div class="container">
+      <aside>
+        <header>
+          <h1>ArcGIS Feature View</h1>
+          <p>This is generally used for viewing ArcGIS feature endpoints and download it</p>
+        </header>
+        <div>
+          <div class="search">
+            <input
+              type="text"
+              id="url"
+              name="url"
+              placeholder="Paste ArcGIS Feature Endpoint"
+            />
+            <button id="view">View</button>
+          </div>
+          <div class="example">
+            <p>ArcGIS Portal</p>
+            <a
+              href="https://www.arcgis.com/home/item.html?id=79461a1ec0974301bde274177c7108bd#overview"
+              target="_blank"
+              >Sample Link</a
+            >
+          </div>
+          <div class="button">
+            <button id="geojson">Download File</button>
+            <button id="csv">Download CSV</button>
+          </div>
+        </div>
+      </aside>
+      <div id="map"></div>
+    </div>
   </body>
-  <script type="module" src="js/map.js"></script>
-  <script type="module" src="js/turf.js"></script>
+
   <script type="module" src="js/app.js"></script>
-  <
 </html>
